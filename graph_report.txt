@@ -1,0 +1,36 @@
+invalid shapes repaired: 0
+short side of each shape (m):
+count    17428.000000
+mean         7.684376
+std          1.809080
+min          0.124628
+25%          7.313557
+50%          7.313613
+75%          7.474909
+max         28.790622
+dtype: float64
+pairs to check: 34819
+
+How much the end-gap choice matters:
+  gap 0.5 m: links 27239, largest part 99.59%
+  gap 1.0 m: links 27281, largest part 99.59%
+  gap 2.0 m: links 27377, largest part 99.59%
+
+largest part: 17356 of 17428 (99.59%)
+number of parts: 23 | biggest five: [17356, 16, 8, 7, 4]
+streets with no links: 6
+links per street:
+0        6
+1      465
+2     5632
+3     4539
+4     5380
+5      908
+6      379
+7       86
+8       22
+9        7
+10       3
+11       1
+saved edges (27229, 2)
+saved data/processed/graph_map.png

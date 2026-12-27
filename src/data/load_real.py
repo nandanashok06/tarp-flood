@@ -57,8 +57,8 @@ def long_side(geom):
 
 centre = shapes.geometry.centroid
 segments = pd.DataFrame({
-    "seg_id": node.FID_.to_numpy(),
-    "length_m": [long_side(s) for s in shapes.geometry],
+    "seg_id": node.FID_.to_numpy(),    
+    "length_m": shapes.geometry.area.to_numpy() / 7.31,  # area ÷ usual width
     "x": centre.x.to_numpy(), "y": centre.y.to_numpy(),
     "elev": node.ELV.to_numpy(), "twi": node.TWI.to_numpy(), "dtw": node.DTW.to_numpy(),
 })
